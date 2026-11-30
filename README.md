@@ -52,10 +52,10 @@ data/                   The files you edit most often
   attended.json           Conferences we attend, by year
   hs-awards.json          Awards from our high school conference
 
-static/                 Pages written by hand (just edit the HTML)
+static/                 Pages written by hand, and should not be edited often (hence the static)
   about.html  contact.html  new-to-mun.html  social.html  search.html
 
-variable/               Pages that are filled in from data/
+variable/               Pages that are filled in from data/, and will be edited fairly often (hence the variable)
   officers.html  conferences-we-attend.html  high-school-conference.html
   events.html             (written by hand, see Events page)
 
